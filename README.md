@@ -2,7 +2,7 @@
 
 An interactive 3D visualiser for a single qubit. Prepare a state, apply quantum gates, and watch the state vector rotate around the Bloch sphere while the panel shows the amplitudes, angles and measurement probabilities.
 
-Built with TypeScript and Three.js. The quantum maths is written from scratch, with no physics libraries.
+Built with TypeScript, Three.js and without physics libraries.
 
 ## Features
 
